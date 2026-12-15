@@ -1,8 +1,11 @@
 # Paws 🐾
 
-<hr>
-![Project Screenshot](paws.png)
+<p align="left">
+  <img src="paws.png" alt="paws" width="300" />
+</p>
 
+
+<hr>
 
 Paws is a tiny, experimental AI agent that I'm building from scratch to learn how agents work. It's designed to handle small tasks by **reading files, writing files and running commands**, using a simple loop: the model picks a tool, the program runs it and the result goes back to the model.
 
